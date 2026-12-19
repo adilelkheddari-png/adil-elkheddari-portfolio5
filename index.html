@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adil Elkheddari — Web Development, Digital Marketing &amp; E-commerce</title>
+  <meta name="description" content="Personal portfolio of Adil Elkheddari, a passionate student exploring Web Development, Digital Marketing, and E-commerce. Building digital experiences that make an impact.">
+  <meta name="keywords" content="Adil Elkheddari, portfolio, web development, digital marketing, e-commerce, HTML, CSS, JavaScript, branding, market research">
+  <meta name="author" content="Adil Elkheddari">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adil Elkheddari — Building Digital Experiences That Make an Impact">
+  <meta property="og:description" content="Portfolio showcasing web development, branding, digital marketing, and e-commerce research projects by Adil Elkheddari.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Adil Elkheddari — Portfolio">
+  <meta name="twitter:description" content="Student exploring Web Development, Digital Marketing, and E-commerce.">
+
+  <!-- Inline SVG Favicon (no external asset needed) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B192C'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' letter-spacing='-1' fill='%23FFFFFF'%3EAE%3C/text%3E%3Ccircle cx='51' cy='15' r='4' fill='%233B82F6'/%3E%3C/svg%3E">
+
+  <!-- Typography: Plus Jakarta Sans + Instrument Serif + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Reading / Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Adil Elkheddari — Home">
+        <span class="brand-mark" aria-hidden="true">AE<span class="brand-dot"></span></span>
+        <span class="brand-name">Adil Elkheddari</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Contact</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-backdrop" data-close-menu></div>
+    <nav class="mobile-menu-panel" aria-label="Mobile navigation">
+      <div class="mobile-menu-header">
+        <div class="mobile-menu-brand">
+          <span class="brand-mark" aria-hidden="true">AE<span class="brand-dot"></span></span>
+          <span class="mobile-menu-label">Navigation</span>
+        </div>
+        <button type="button" class="mobile-menu-close" id="mobileMenuClose" data-close-menu aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link"><span class="mono-idx">01</span> About</a></li>
+        <li><a href="#skills" class="mobile-nav-link"><span class="mono-idx">02</span> Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link"><span class="mono-idx">03</span> Projects</a></li>
+        <li><a href="#journey" class="mobile-nav-link"><span class="mono-idx">04</span> Journey</a></li>
+        <li><a href="#contact" class="mobile-nav-link"><span class="mono-idx">05</span> Contact</a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <p class="mobile-menu-note">Web Development · Digital Marketing · E-commerce</p>
+        <a href="#contact" class="btn btn-primary btn-block mobile-cta">Start a Conversation</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Hero Copy -->
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal" style="--delay: 0ms;">
+            <span class="eyebrow-pulse" aria-hidden="true"></span>
+            <span class="eyebrow-name">Adil Elkheddari</span>
+            <span class="eyebrow-sep" aria-hidden="true">/</span>
+            <span class="eyebrow-role">Digital Portfolio</span>
+          </div>
+
+          <h1 class="hero-title reveal" style="--delay: 80ms;">
+            Building Digital Experiences That Make an <span class="title-italic">Impact.</span>
+          </h1>
+
+          <p class="hero-lead reveal" style="--delay: 160ms;">
+            I’m a passionate student exploring Web Development, Digital Marketing and E-commerce. I enjoy transforming ideas into creative digital experiences and continuously improving my skills.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 240ms;">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-lg">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal" style="--delay: 320ms;">
+            <div class="meta-item">
+              <span class="meta-label">Disciplines</span>
+              <span class="meta-value">Web · Marketing · E-commerce</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Approach</span>
+              <span class="meta-value">Clean Design &amp; Continuous Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Composition (Interactive Technology + Creativity Sculpture) -->
+        <div class="hero-visual reveal" style="--delay: 200ms;" aria-hidden="true">
+          <div class="studio-canvas" id="heroTilt">
+            <!-- Architectural background card -->
+            <div class="studio-frame">
+              <div class="studio-frame-bar">
+                <div class="frame-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="frame-tag">adil.elkheddari / studio</span>
+                <span class="frame-status">v1.0</span>
+              </div>
+
+              <!-- Central Vector Orbital / Creative Tech Matrix -->
+              <div class="studio-stage">
+                <svg class="studio-svg" viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.26"/>
+                      <stop offset="65%" stop-color="#2563EB" stop-opacity="0.06"/>
+                      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="ringGrad" x1="60" y1="40" x2="360" y2="300" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.65"/>
+                      <stop offset="50%" stop-color="#0B192C" stop-opacity="0.25"/>
+                      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.55"/>
+                    </linearGradient>
+                    <linearGradient id="prismFill" x1="150" y1="88" x2="270" y2="252" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#132946"/>
+                      <stop offset="100%" stop-color="#0B192C"/>
+                    </linearGradient>
+                    <linearGradient id="accentStroke" x1="145" y1="120" x2="275" y2="220" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#93C5FD"/>
+                      <stop offset="100%" stop-color="#2563EB"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Soft radial core illumination -->
+                  <circle cx="210" cy="170" r="142" fill="url(#coreGlow)"/>
+
+                  <!-- Architectural concentric rings -->
+                  <circle cx="210" cy="170" r="126" stroke="#0B192C" stroke-opacity="0.08" stroke-dasharray="4 6"/>
+                  <circle cx="210" cy="170" r="96" stroke="url(#ringGrad)" stroke-width="1.25"/>
+                  <ellipse cx="210" cy="170" rx="146" ry="56" transform="rotate(-18 210 170)" stroke="#1D4ED8" stroke-opacity="0.32" stroke-width="1.15"/>
+                  <ellipse cx="210" cy="170" rx="146" ry="56" transform="rotate(24 210 170)" stroke="#0B192C" stroke-opacity="0.16" stroke-width="1"/>
+
+                  <!-- Crosshair grid markers -->
+                  <path d="M210 24V44M210 296V316M64 170H84M336 170H356" stroke="#0B192C" stroke-opacity="0.18" stroke-width="1"/>
+                  <path d="M96 68H106M101 63V73M314 268H324M319 263V273" stroke="#1D4ED8" stroke-opacity="0.45" stroke-width="1.2"/>
+
+                  <!-- Orbital nodes -->
+                  <g class="orbit-node orbit-node-a">
+                    <circle cx="302" cy="134" r="6" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+                    <circle cx="302" cy="134" r="12" stroke="#1D4ED8" stroke-opacity="0.22"/>
+                  </g>
+                  <g class="orbit-node orbit-node-b">
+                    <circle cx="118" cy="212" r="5" fill="#1D4ED8"/>
+                    <circle cx="118" cy="212" r="11" stroke="#1D4ED8" stroke-opacity="0.25"/>
+                  </g>
+                  <g class="orbit-node orbit-node-c">
+                    <circle cx="176" cy="79" r="4" fill="#0B192C"/>
+                  </g>
+
+                  <!-- Central isometric emblem (Code meets Creativity) -->
+                  <g class="prism-group">
+                    <polygon points="210,104 268,137 268,203 210,236 152,203 152,137" fill="url(#prismFill)" stroke="url(#accentStroke)" stroke-width="1.4"/>
+                    <path d="M210 104V170M268 137L210 170M152 137L210 170" stroke="#93C5FD" stroke-opacity="0.32" stroke-width="1"/>
+                    <path d="M210 170V236" stroke="#3B82F6" stroke-opacity="0.48" stroke-width="1"/>
+                    <text x="210" y="177" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5">AE</text>
+                  </g>
+
+                  <!-- Delicate spark accents -->
+                  <path d="M332 82L334.5 89.5L342 92L334.5 94.5L332 102L329.5 94.5L322 92L329.5 89.5L332 82Z" fill="#2563EB" fill-opacity="0.7"/>
+                  <path d="M84 252L85.8 257.2L91 259L85.8 260.8L84 266L82.2 260.8L77 259L82.2 257.2L84 252Z" fill="#0B192C" fill-opacity="0.35"/>
+                </svg>
+              </div>
+
+              <!-- Studio bottom coordinates bar -->
+              <div class="studio-frame-foot">
+                <span>CODE</span>
+                <span class="foot-dot"></span>
+                <span>BRAND</span>
+                <span class="foot-dot"></span>
+                <span>STRATEGY</span>
+              </div>
+            </div>
+
+            <!-- Floating Cards Wrapper (overlays on desktop, clean strip on mobile) -->
+            <div class="float-cards-layer">
+              <!-- Floating Card 1: Code snippet -->
+              <div class="float-card float-code">
+                <div class="float-code-line"><span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"impact"</span><span class="tok-tag">&gt;</span></div>
+                <div class="float-code-line indent"><span class="tok-fn">craft</span>({ clean: <span class="tok-bool">true</span> });</div>
+                <div class="float-code-line"><span class="tok-tag">&lt;/section&gt;</span></div>
+              </div>
+
+              <!-- Floating Card 2: Growth / SEO mini card -->
+              <div class="float-card float-growth">
+                <div class="float-growth-head">
+                  <span class="float-label">Digital Strategy</span>
+                  <span class="float-pill">SEO</span>
+                </div>
+                <svg class="sparkline" viewBox="0 0 120 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M2 28C16 26 24 18 38 20C52 22 60 11 76 13C90 15 102 6 118 4" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M2 28C16 26 24 18 38 20C52 22 60 11 76 13C90 15 102 6 118 4V34H2V28Z" fill="url(#sparkFill)"/>
+                  <defs>
+                    <linearGradient id="sparkFill" x1="60" y1="4" x2="60" y2="34" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.18"/>
+                      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="118" cy="4" r="3" fill="#1D4ED8"/>
+                </svg>
+              </div>
+
+              <!-- Floating Card 3: E-commerce badge -->
+              <div class="float-card float-brand">
+                <span class="float-swatch-group">
+                  <span class="swatch s-navy"></span>
+                  <span class="swatch s-blue"></span>
+                  <span class="swatch s-sand"></span>
+                </span>
+                <span class="float-brand-text">Creative Direction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll indicator -->
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span class="scroll-hint-line"></span>
+        <span class="scroll-hint-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="section section-about" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-aside reveal">
+          <div class="section-index">
+            <span class="mono-idx">01</span>
+            <span>About Me</span>
+          </div>
+          <h2 class="section-title" id="about-heading">
+            Curiosity turned into craft, one project at a time.
+          </h2>
+          <blockquote class="principle-card">
+            <p>“Good digital work balances clear thinking, thoughtful design, and the willingness to keep learning.”</p>
+          </blockquote>
+        </div>
+
+        <div class="about-body">
+          <div class="about-prose reveal" style="--delay: 80ms;">
+            <p class="lead-paragraph">
+              I’m Adil Elkheddari, a motivated student with a strong curiosity for how technology, design, and business work together online.
+            </p>
+            <p>
+              My learning journey moves between building clean, responsive web interfaces with HTML, CSS, and JavaScript, understanding how audiences discover brands through digital marketing, and studying what makes e-commerce experiences feel trustworthy and memorable.
+            </p>
+            <p>
+              Rather than chasing shortcuts, I prefer learning by building real concepts — sketching brand ideas, researching markets, writing structured code, and refining every detail until the result feels purposeful and clear.
+            </p>
+          </div>
+
+          <div class="pillars-grid reveal" style="--delay: 160ms;">
+            <article class="pillar-item">
+              <span class="pillar-num mono-idx">I.</span>
+              <h3 class="pillar-title">Web Craft</h3>
+              <p class="pillar-desc">Turning ideas into structured, responsive pages with semantic HTML, clean CSS, and practical JavaScript.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-num mono-idx">II.</span>
+              <h3 class="pillar-title">Digital Marketing</h3>
+              <p class="pillar-desc">Exploring search visibility, social media storytelling, and content strategy that connects with people.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-num mono-idx">III.</span>
+              <h3 class="pillar-title">E-commerce Mindset</h3>
+              <p class="pillar-desc">Studying brand positioning, customer journeys, and digital business models through hands-on concepts.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section section-skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">
+            <span class="mono-idx">02</span>
+            <span>Skills &amp; Tools</span>
+          </div>
+          <div class="section-header-row">
+            <h2 class="section-title" id="skills-heading">
+              Foundations I’m actively building.
+            </h2>
+            <p class="section-subtitle">
+              An honest overview of the core disciplines and everyday tools I use as a student developing my technical, creative, and business skills.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Web Development -->
+          <article class="skill-card reveal" style="--delay: 40ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="skill-index mono-idx">01</span>
+            </div>
+            <h3 class="skill-card-title">Web Development</h3>
+            <p class="skill-card-desc">Building structured, responsive layouts and clean front-end interactions from the ground up.</p>
+            <ul class="skill-tags" aria-label="Web Development skills">
+              <li class="skill-tag">HTML</li>
+              <li class="skill-tag">CSS</li>
+              <li class="skill-tag">JavaScript</li>
+            </ul>
+            <div class="skill-card-foot">
+              <span class="stage-dot" aria-hidden="true"></span>
+              <span>Core Foundation &amp; Practice</span>
+            </div>
+          </article>
+
+          <!-- Category 2: Digital Marketing -->
+          <article class="skill-card reveal" style="--delay: 100ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M18 9l-5 5-2-2-4 4"></path>
+                </svg>
+              </span>
+              <span class="skill-index mono-idx">02</span>
+            </div>
+            <h3 class="skill-card-title">Digital Marketing</h3>
+            <p class="skill-card-desc">Learning how visibility, audience insights, and clear messaging help digital projects grow.</p>
+            <ul class="skill-tags" aria-label="Digital Marketing skills">
+              <li class="skill-tag">SEO</li>
+              <li class="skill-tag">Social Media Marketing</li>
+              <li class="skill-tag">Content Strategy</li>
+            </ul>
+            <div class="skill-card-foot">
+              <span class="stage-dot stage-learning" aria-hidden="true"></span>
+              <span>Studying &amp; Applying</span>
+            </div>
+          </article>
+
+          <!-- Category 3: E-commerce -->
+          <article class="skill-card reveal" style="--delay: 160ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </span>
+              <span class="skill-index mono-idx">03</span>
+            </div>
+            <h3 class="skill-card-title">E-commerce</h3>
+            <p class="skill-card-desc">Understanding how cohesive branding and thoughtful storefronts shape digital business concepts.</p>
+            <ul class="skill-tags" aria-label="E-commerce skills">
+              <li class="skill-tag">Online Stores</li>
+              <li class="skill-tag">Branding</li>
+              <li class="skill-tag">Digital Business</li>
+            </ul>
+            <div class="skill-card-foot">
+              <span class="stage-dot stage-learning" aria-hidden="true"></span>
+              <span>Concept-Driven Learning</span>
+            </div>
+          </article>
+
+          <!-- Category 4: Tools -->
+          <article class="skill-card reveal" style="--delay: 220ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </span>
+              <span class="skill-index mono-idx">04</span>
+            </div>
+            <h3 class="skill-card-title">Tools</h3>
+            <p class="skill-card-desc">Everyday platforms I rely on for coding, version control, visual layout, and storefront prototyping.</p>
+            <ul class="skill-tags" aria-label="Tools">
+              <li class="skill-tag">VS Code</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">Canva</li>
+              <li class="skill-tag">Shopify</li>
+            </ul>
+            <div class="skill-card-foot">
+              <span class="stage-dot" aria-hidden="true"></span>
+              <span>Daily Workflow</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="skills-honest-note reveal" style="--delay: 240ms;">
+          Every skill listed above reflects active learning and hands-on personal projects — I believe in steady growth and transparent progress.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section section-projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">
+            <span class="mono-idx">03</span>
+            <span>Selected Work</span>
+          </div>
+          <div class="section-header-row projects-header-row">
+            <div>
+              <h2 class="section-title" id="projects-heading">
+                Projects &amp; Concepts.
+              </h2>
+              <p class="section-subtitle">
+                A curated selection of personal builds, brand concepts, and market research studies. Click any project to inspect its story and scope.
+              </p>
+            </div>
+
+            <!-- Interactive Filter Bar -->
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+              <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="web">Web</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ecommerce">E-commerce</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="research">Research</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Personal Portfolio Website -->
+          <article class="project-card reveal" data-category="web" data-project-id="portfolio" style="--delay: 40ms;">
+            <button type="button" class="project-visual-btn" data-open-project="portfolio" aria-label="Open details for Personal Portfolio Website">
+              <div class="project-visual visual-portfolio">
+                <div class="mock-browser">
+                  <div class="mock-browser-top">
+                    <span class="mb-dots"><i></i><i></i><i></i></span>
+                    <span class="mb-bar"></span>
+                    <span class="mb-chip">HTML · CSS · JS</span>
+                  </div>
+                  <div class="mock-browser-body">
+                    <div class="mb-hero-left">
+                      <span class="mb-eyebrow">ADIL ELKHEDDARI</span>
+                      <span class="mb-title-line long"></span>
+                      <span class="mb-title-line med"></span>
+                      <span class="mb-title-line short"></span>
+                      <div class="mb-cta-row">
+                        <span class="mb-btn-dark"></span>
+                        <span class="mb-btn-light"></span>
+                      </div>
+                    </div>
+                    <div class="mb-hero-right">
+                      <div class="mb-orb">
+                        <span class="mb-orb-core">AE</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mb-footer-grid">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <div class="project-meta-left">
+                  <span class="project-num mono-idx">01</span>
+                  <span class="project-cat">Web Development · UI/UX</span>
+                </div>
+                <span class="project-status-pill">Personal Build</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                A custom-designed portfolio built purely with semantic HTML5, CSS3, and Vanilla JavaScript — focusing on clean visual hierarchy, responsive layouts, smooth transitions, and accessible navigation.
+              </p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                </div>
+                <button type="button" class="project-link-btn" data-open-project="portfolio">
+                  <span>View Project</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: KHDARIÉ -->
+          <article class="project-card reveal" data-category="ecommerce" data-project-id="khdarie" style="--delay: 120ms;">
+            <button type="button" class="project-visual-btn" data-open-project="khdarie" aria-label="Open details for KHDARIÉ Luxury Women’s Bags E-commerce Concept">
+              <div class="project-visual visual-khdarie">
+                <div class="lux-canvas">
+                  <div class="lux-top-bar">
+                    <span>COLLECTION 01</span>
+                    <span>MAISON</span>
+                  </div>
+                  <div class="lux-center">
+                    <svg class="lux-bag-svg" viewBox="0 0 180 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <!-- Minimalist architectural luxury handbag illustration -->
+                      <path d="M65 56V42C65 28.1929 76.1929 17 90 17C103.807 17 115 28.1929 115 42V56" stroke="#D8C3A5" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M40 58H140L150 128C150.5 131.5 147.8 134.5 144.3 134.5H35.7C32.2 134.5 29.5 131.5 30 128L40 58Z" fill="rgba(255,255,255,0.06)" stroke="#EDE2D0" stroke-width="1.6"/>
+                      <path d="M38 69C54 88 126 88 142 69" stroke="#D8C3A5" stroke-opacity="0.7" stroke-width="1.2"/>
+                      <rect x="82" y="79" width="16" height="10" rx="2" fill="#0B192C" stroke="#D8C3A5" stroke-width="1.2"/>
+                      <line x1="90" y1="79" x2="90" y2="89" stroke="#D8C3A5" stroke-width="1"/>
+                      <line x1="20" y1="138" x2="160" y2="138" stroke="rgba(237,226,208,0.22)" stroke-width="1"/>
+                    </svg>
+                    <div class="lux-wordmark">KHDARIÉ</div>
+                    <div class="lux-sub">LUXURY LEATHER GOODS · CONCEPT</div>
+                  </div>
+                  <div class="lux-swatches">
+                    <span style="background:#0B192C"></span>
+                    <span style="background:#D8C3A5"></span>
+                    <span style="background:#5E4B3C"></span>
+                    <span style="background:#F3EFE9"></span>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <div class="project-meta-left">
+                  <span class="project-num mono-idx">02</span>
+                  <span class="project-cat">E-commerce · Branding</span>
+                </div>
+                <span class="project-status-pill">Concept Study</span>
+              </div>
+              <h3 class="project-title">KHDARIÉ — Luxury Women’s Bags Concept</h3>
+              <p class="project-desc">
+                An e-commerce brand concept centered on elegant women’s handbags. Explores visual identity, minimalist product presentation, luxury tone of voice, and digital storefront strategy.
+              </p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span>Branding</span>
+                  <span>Storefront</span>
+                  <span>Shopify</span>
+                </div>
+                <button type="button" class="project-link-btn" data-open-project="khdarie">
+                  <span>View Project</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Dakhla GOLD -->
+          <article class="project-card reveal" data-category="research" data-project-id="dakhla" style="--delay: 200ms;">
+            <button type="button" class="project-visual-btn" data-open-project="dakhla" aria-label="Open details for Dakhla GOLD Hotel Business and Market Research Project">
+              <div class="project-visual visual-dakhla">
+                <div class="research-canvas">
+                  <div class="res-header">
+                    <span class="res-kicker">MARKET RESEARCH BRIEF</span>
+                    <span class="res-badge">HOSPITALITY</span>
+                  </div>
+                  <div class="res-title-row">
+                    <span class="res-brand">Dakhla <em>GOLD</em></span>
+                    <span class="res-coords">23.68° N · COASTAL</span>
+                  </div>
+                  <svg class="res-wave-svg" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M0 64C42 42 84 82 132 58C180 34 222 18 268 38C292 48 308 42 320 34V96H0V64Z" fill="rgba(29,78,216,0.12)"/>
+                    <path d="M0 72C48 54 96 76 146 62C196 48 242 28 320 52V96H0V72Z" fill="rgba(11,25,44,0.08)"/>
+                    <path d="M0 64C42 42 84 82 132 58C180 34 222 18 268 38C292 48 308 42 320 34" stroke="#1D4ED8" stroke-width="1.8"/>
+                    <circle cx="132" cy="58" r="3.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+                    <circle cx="268" cy="38" r="3.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+                    <line x1="132" y1="58" x2="132" y2="96" stroke="#1D4ED8" stroke-opacity="0.22" stroke-dasharray="2 3"/>
+                    <line x1="268" y1="38" x2="268" y2="96" stroke="#1D4ED8" stroke-opacity="0.22" stroke-dasharray="2 3"/>
+                  </svg>
+                  <div class="res-metrics">
+                    <div class="res-metric">
+                      <span class="rm-label">Focus</span>
+                      <span class="rm-val">Positioning</span>
+                    </div>
+                    <div class="res-metric">
+                      <span class="rm-label">Analysis</span>
+                      <span class="rm-val">Market Fit</span>
+                    </div>
+                    <div class="res-metric">
+                      <span class="rm-label">Channel</span>
+                      <span class="rm-val">Digital Growth</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <div class="project-meta-left">
+                  <span class="project-num mono-idx">03</span>
+                  <span class="project-cat">Business · Market Research</span>
+                </div>
+                <span class="project-status-pill">Research</span>
+              </div>
+              <h3 class="project-title">Dakhla GOLD — Hotel Business &amp; Market Research</h3>
+              <p class="project-desc">
+                A hospitality business and market research project analyzing target guest segments, competitive positioning, experience value, and digital marketing opportunities in Dakhla.
+              </p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span>Research</span>
+                  <span>Strategy</span>
+                  <span>Hospitality</span>
+                </div>
+                <button type="button" class="project-link-btn" data-open-project="dakhla">
+                  <span>View Project</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-disclaimer reveal" style="--delay: 220ms;">
+          Note: KHDARIÉ and Dakhla GOLD are concept and market research projects without public live URLs. Select “View Project” on any card for a detailed overview.
+        </p>
+      </div>
+    </section>
+
+    <!-- MY JOURNEY SECTION -->
+    <section class="section section-journey" id="journey" aria-labelledby="journey-heading">
+      <div class="container journey-layout">
+        <div class="journey-aside reveal">
+          <div class="section-index">
+            <span class="mono-idx">04</span>
+            <span>My Journey</span>
+          </div>
+          <h2 class="section-title" id="journey-heading">
+            Growing through technology, business &amp; creativity.
+          </h2>
+          <p class="section-subtitle">
+            Every step has been shaped by curiosity — moving from learning fundamentals to applying them inside structured digital and business concepts.
+          </p>
+        </div>
+
+        <div class="timeline" id="journeyTimeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-item reveal" style="--delay: 40ms;">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <span class="timeline-phase mono-idx">Phase 01</span>
+                <span class="timeline-tag">Spark</span>
+              </div>
+              <h3 class="timeline-title">Discovering the Digital Ecosystem</h3>
+              <p class="timeline-desc">
+                Developed a growing fascination for how websites, visual identity, and online businesses shape user experiences and create real value.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay: 100ms;">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <span class="timeline-phase mono-idx">Phase 02</span>
+                <span class="timeline-tag">Technology</span>
+              </div>
+              <h3 class="timeline-title">Building Web Foundations</h3>
+              <p class="timeline-desc">
+                Focused on learning HTML5, CSS3, and Vanilla JavaScript through hands-on practice — understanding layout systems, responsive design, and interactive UI fundamentals.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay: 160ms;">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <span class="timeline-phase mono-idx">Phase 03</span>
+                <span class="timeline-tag">Marketing</span>
+              </div>
+              <h3 class="timeline-title">Exploring Digital Marketing &amp; Strategy</h3>
+              <p class="timeline-desc">
+                Broadened my perspective with SEO, social media marketing, and content strategy to see how technical builds connect with meaningful audience engagement.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay: 220ms;">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <span class="timeline-phase mono-idx">Phase 04</span>
+                <span class="timeline-tag">Business</span>
+              </div>
+              <h3 class="timeline-title">Applying Ideas to Real Concepts</h3>
+              <p class="timeline-desc">
+                Combined creativity and structured analysis in concept projects — shaping KHDARIÉ as a luxury e-commerce brand concept and conducting hotel market research for Dakhla GOLD.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay: 280ms;">
+            <span class="timeline-marker is-current" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <span class="timeline-phase mono-idx">Present</span>
+                <span class="timeline-tag tag-accent">Ongoing</span>
+              </div>
+              <h3 class="timeline-title">Refining Craft &amp; Moving Forward</h3>
+              <p class="timeline-desc">
+                Launching this personal portfolio while continuing to sharpen front-end development, e-commerce thinking, and digital storytelling through new learning challenges.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-bg-pattern" aria-hidden="true"></div>
+
+          <div class="contact-grid">
+            <!-- Left CTA & Direct Links -->
+            <div class="contact-info">
+              <div class="section-index index-light">
+                <span class="mono-idx">05</span>
+                <span>Get in Touch</span>
+              </div>
+              <h2 class="contact-title" id="contact-heading">
+                Let’s connect and build something <span class="title-italic-light">meaningful.</span>
+              </h2>
+              <p class="contact-lead">
+                Whether you’d like to discuss a creative idea, share feedback, explore a student collaboration, or simply say hello — I’d be glad to hear from you.
+              </p>
+
+              <!-- Direct Contact Cards -->
+              <div class="contact-links">
+                <div class="contact-link-row">
+                  <div class="contact-link-main">
+                    <span class="cl-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                      </svg>
+                    </span>
+                    <div>
+                      <span class="cl-label">Email <span class="placeholder-pill">Placeholder</span></span>
+                      <a href="mailto:contact@example.com" class="cl-value">contact@example.com</a>
+                    </div>
+                  </div>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" data-email="contact@example.com" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="social-row">
+                  <a href="#contact" class="social-card" data-placeholder-link="LinkedIn" aria-label="LinkedIn profile link placeholder">
+                    <span class="social-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                      </svg>
+                    </span>
+                    <span class="social-text">
+                      <span class="social-name">LinkedIn</span>
+                      <span class="social-sub">Link Placeholder</span>
+                    </span>
+                    <svg class="social-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+
+                  <a href="#contact" class="social-card" data-placeholder-link="GitHub" aria-label="GitHub profile link placeholder">
+                    <span class="social-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                      </svg>
+                    </span>
+                    <span class="social-text">
+                      <span class="social-name">GitHub</span>
+                      <span class="social-sub">Link Placeholder</span>
+                    </span>
+                    <svg class="social-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Message Composer -->
+            <div class="contact-form-wrap">
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-head">
+                  <h3>Send a Quick Message</h3>
+                  <p>Draft a message directly or open it in your email app.</p>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderName">Name</label>
+                  <input type="text" id="senderName" name="name" placeholder="Your name" autocomplete="name" required>
+                  <span class="field-error" id="nameError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail">Email</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  <span class="field-error" id="emailError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderMessage">Message</label>
+                  <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about your project, idea, or question..." required></textarea>
+                  <span class="field-error" id="messageError" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn-light btn-block btn-lg">
+                  <span>Prepare Message</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+
+                <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">AE<span class="brand-dot"></span></span>
+        <span class="footer-copy">© <span id="currentYear">2026</span> Adil Elkheddari. Designed &amp; built with HTML, CSS &amp; JavaScript.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <span>Top</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5"></line>
+          <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div class="modal-header-meta">
+          <span class="mono-idx" id="modalIndex">01</span>
+          <span class="modal-cat" id="modalCategory">Category</span>
+          <span class="modal-status-badge" id="modalStatusBadge">Status</span>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" data-close-modal aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-visual" id="modalVisual" aria-hidden="true"></div>
+
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        <p class="modal-summary" id="modalSummary"></p>
+
+        <div class="modal-grid">
+          <div class="modal-block">
+            <h4 class="modal-block-title">Key Focus Areas</h4>
+            <ul class="modal-list" id="modalHighlights"></ul>
+          </div>
+          <div class="modal-block">
+            <h4 class="modal-block-title">Skills &amp; Tools Applied</h4>
+            <div class="modal-tags" id="modalTools"></div>
+            <div class="modal-note-box">
+              <span class="note-label">Availability</span>
+              <p id="modalAvailability"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modalPrevBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Previous</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="modalNextBtn">
+          <span>Next Project</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span class="toast-text" id="toastText"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
